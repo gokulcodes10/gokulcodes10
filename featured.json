@@ -182,5 +182,16 @@
     "stack": [
       "HTML"
     ]
+  },
+  {
+    "name": "htsma-trust-map",
+    "title": "htsma trust map",
+    "private": false,
+    "auto": true,
+    "blurb": "Interactive companion to IIM ATM 2026 poster CMS_094",
+    "link": "https://github.com/gokulcodes10/htsma-trust-map",
+    "stack": [
+      "HTML"
+    ]
   }
 ]

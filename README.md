@@ -130,6 +130,12 @@ SakhaAI Infotech
 
 ![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat)
 
+#### [htsma trust map](https://github.com/gokulcodes10/htsma-trust-map)
+
+Interactive companion to IIM ATM 2026 poster CMS_094
+
+![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat)
+
 <!-- FEATURED:END -->
 
 ---
